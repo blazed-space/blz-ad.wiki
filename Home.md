@@ -22,8 +22,8 @@ Welcome to the blz-ad wiki!
 * To compile: GCC, libmariadb-dev or libmongoc-dev
 
 ## TODO
-[*] Add project skeleton
-[] Add `--enable-feature-x` and `--with-feature-y` switch cases in configure.ac
-[] Add library checks at configure time
-[] Add custom `config.h.in`
+- [*] Add project skeleton
+- [ ] Add `--enable-feature-x` and `--with-feature-y` switch cases in configure.ac
+- [ ] Add library checks at configure time
+- [ ] Add custom `config.h.in`
 
