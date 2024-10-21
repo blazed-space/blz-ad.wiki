@@ -23,7 +23,7 @@ Welcome to the blz-ad wiki!
 
 ## TODO
 [*] Add project skeleton
-[ ] Add `--enable-feature-x` and `--with-feature-y` switch cases in configure.ac
-[ ] Add library checks at configure time
-[ ] Add custom `config.h.in`
+[] Add `--enable-feature-x` and `--with-feature-y` switch cases in configure.ac
+[] Add library checks at configure time
+[] Add custom `config.h.in`
 
