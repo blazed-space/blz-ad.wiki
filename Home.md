@@ -21,3 +21,9 @@ Welcome to the blz-ad wiki!
 * Linux programs: Bind, Samba, DHCP-server, Kerberos, FreeRadius, OpenLDAP, MariaDB or MongoDB.
 * To compile: GCC, libmariadb-dev or libmongoc-dev
 
+## TODO
+[*] Add project skeleton
+[ ] Add `--enable-feature-x` and `--with-feature-y` switch cases in configure.ac
+[ ] Add library checks at configure time
+[ ] Add custom `config.h.in`
+
